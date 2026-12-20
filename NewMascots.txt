@@ -100,6 +100,7 @@ Lumberjack;Lumberjill
 Macks
 Magic
 Magicians
+Magics
 Mammoths
 Maniacs
 Maple Leafs
@@ -146,7 +147,9 @@ Rams;Lady Rams
 Rangers;Penguins
 Raven
 Reapers
+Red Riders
 Red Riots
+Redstreaks
 Ringtails
 Rocks
 Roughers
